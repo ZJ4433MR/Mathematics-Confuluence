@@ -22,3 +22,5 @@ To use precomputed probes, pass direct rows in `(B, C)` order and replayed
 rows in `(new C, new B)` order to `Confluence`. Both `BC` and `CB` return
 completed rows in `(B, C)` order. A single measured first reveal can be reused
 across all rows of the second-block ensemble.
+
+[Experimental settings, checkpoint hashes, and result verification](reproducibility/README.md)

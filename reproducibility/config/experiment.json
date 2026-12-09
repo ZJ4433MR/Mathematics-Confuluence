@@ -1,0 +1,50 @@
+{
+  "data_source_sha256": {
+    "fr": "d11f87b42f301ea931d1ddc823d3e2125aba4c8310eeeec43f96554e98b1ebb4",
+    "ett": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "aq": "8f77b738ae4c50621705a308e606e6229564ad7ad20358986bd6031355f0ab5f"
+  },
+  "checkpoint_sha256": {
+    "fr0": "c2833b2cd6b7de28867650ab85950d66e55b35f29fdedf903c264edc61293ff9",
+    "fr1": "3a39176378e58486bbb8c0139dacfe99992a940f072622b2ef19a85fdf7b87f5",
+    "ett0": "ff57530fa41c81262def8f278c7711c1b3945374747d882f3e455506e051317a",
+    "ett1": "834afe76f9d5edc3457ab8e91f673678027de496481b7bcfa14eb35c5b2052d3",
+    "aq": "1b182201bf45dcc1f68bc35228268efc81349a5410b74b523f6df018e779cfd0"
+  },
+  "sampler_environment": {
+    "python": "3.10",
+    "pytorch": "2.1.2",
+    "cuda": "12.1"
+  },
+  "primary_analysis": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261208,
+    "date_block_lengths": {
+      "fr": 6,
+      "ett": 5,
+      "aq": 4
+    },
+    "windows": {
+      "fr": 149,
+      "ett": 90,
+      "aq": 80
+    },
+    "aqi36_resampling_strata": 4,
+    "csdi_primary_datasets": [
+      "fr",
+      "ett"
+    ]
+  },
+  "confluence": {
+    "probe_quartets": 8,
+    "trajectories_per_fit": 96,
+    "location_radius_fraction": 0.085,
+    "shape_radius_fraction": 0.035,
+    "covariance_target_fraction": 0.125,
+    "covariance_weight": 4,
+    "kernel_weight": 0.45,
+    "kernel_target": 0.0025,
+    "score_weight": 2,
+    "score_tolerance": 0.025
+  }
+}

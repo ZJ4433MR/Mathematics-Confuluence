@@ -1,0 +1,11 @@
+scenario,metric,delta,low,high
+compatible_affine,mmd_to_truth,0.0,0.0,0.0
+compatible_affine,mmd_between,0.0,0.0,0.0
+compatible_nonlinear,mmd_to_truth,99.55373031752106,61.495193428237805,139.58349839920726
+compatible_nonlinear,mmd_between,239.26497061973532,157.23275704906536,320.14093229751137
+dependence_and_shift,mmd_to_truth,-3163.6548116990834,-3283.058210250443,-3045.9608734422554
+dependence_and_shift,mmd_between,-4854.6921950710475,-5051.124369551605,-4664.390654806012
+dependence_only,mmd_to_truth,0.0,0.0,0.0
+dependence_only,mmd_between,0.0,0.0,0.0
+scale_only,mmd_to_truth,0.0,0.0,0.0
+scale_only,mmd_between,0.0,0.0,0.0
